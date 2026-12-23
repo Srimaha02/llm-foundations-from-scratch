@@ -38,7 +38,8 @@ Tested across 5 real documents in `notes/` for the query **`"feeling lonely"`** 
 
 
 
-What I Learned
+## What I Learned
+
 1.Token IDs ≠ Meaning: tiktoken only maps subwords to dictionary indices; embeddings capture semantic meaning.
 
 2.Cosine Distance vs Similarity: ChromaDB returns cosine distance (0 = exact match), so similarity is computed as 1 - distance.
