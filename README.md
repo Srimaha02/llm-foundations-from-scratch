@@ -36,7 +36,30 @@ Tested across 5 real documents in `notes/` for the query **`"feeling lonely"`** 
 | **150 tokens** | 20 | 53 | **0.6849** | **Best balance** of focused semantic accuracy and complete readable context. |
 | **500 tokens** | 50 | 17 | **0.5307** | Score drops noticeably as multiple sub-topics dilute a single 384-d vector. |
 
+## Screenshots & Walkthrough
 
+### Folder Structure
+![Folder Structure](screenshots/folder-structure.jpeg)
+
+### Step 1: Tokenization (`tiktoken`)
+![Step 1 Output](screenshots/step1.jpeg)
+
+### Step 2: Embeddings & Cosine Similarity
+![Step 2 Output](screenshots/step2.jpeg)
+
+### Step 3: Persistent ChromaDB Search
+![Step 3 Output](screenshots/step3.jpeg)
+
+### Step 4: Reading Real Files & Chunking
+![Step 4 Output](screenshots/step4.jpeg)
+
+### Step 5: Chunk Size Experiments (`50` vs `150` vs `500`)
+* **Run 1:**
+  ![Step 5.1 Output](screenshots/step5.1.jpeg)
+* **Run 2:**
+  ![Step 5.2 Output](screenshots/step5.2.jpeg)
+* **Run 3:**
+  ![Step 5.3 Output](screenshots/step5.3.jpeg)
 
 ## What I Learned
 
