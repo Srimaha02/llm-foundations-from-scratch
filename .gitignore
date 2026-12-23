@@ -1,0 +1,9 @@
+# Local ChromaDB persistent storage
+my_chroma_db/
+notes_real_db/
+
+# Python cache & virtual environment
+__pycache__/
+*.pyc
+venv/
+.env
